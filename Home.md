@@ -1,1 +1,1 @@
-Welcome to the node-xmpp-bosh wiki!
+* [List of services using node-xmpp-bosh](https://github.com/dhruvbird/node-xmpp-bosh/wiki/Services-using-node-xmpp-bosh)
